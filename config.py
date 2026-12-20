@@ -1,4 +1,4 @@
-BOT_TOKEN = "9166578638:AAExvvlx59Sh5an5KUtTnOKMtI_d_A85-3o"
+BOT_TOKEN = "9166578638:AAFsL-e_EiaM4V-3pH6jQFMp_JCAvdqD1ow"
 
 SUPPORT_USERNAME = "menyzovytmarkov"
 BANNER_PATH = "banner.jpg"
